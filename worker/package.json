@@ -22,12 +22,12 @@
   },
   "devDependencies": {
     "@cloudflare/vitest-pool-workers": "^0.23.0",
-    "@cloudflare/workers-types": "^5.20261103.1",
-    "@types/node": "^26.6.6",
-    "tsx": "^4.23.15",
+    "@cloudflare/workers-types": "^5.20261225.1",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.18",
     "typescript": "^6.0.3",
-    "vite": "^8.3.5",
+    "vite": "^8.4.6",
     "vitest": "~4.1.12",
-    "wrangler": "^4.157.0"
+    "wrangler": "^4.177.0"
   }
 }
